@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.contenedor{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card{
+    text-align: center;
+}
+
+.card img{
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    border: 1px solid #000;
+}
+
+.video{
+    grid-column: 1 / 3;
+}
+
+.video video{
+    width: 400px;
+}
+</style>
+</head>
+<body>
+
+<marquee><img src="logo.png" alt=""></marquee>
+
+<h2>Centro de Estudios de Bachillerato 5/11 </h2>
+
+<div class="contenedor">
+
+    <div class="card">
+        <img src="imagen 1.png" alt="">
+        <br>
+        <a href="https://sites.google.com/view/avila-juliana/p%C3%A1gina-principal"> PENSAMIENTO MATEMATICO, LENGUA Y COMUNICACIÓN 201 </a>
+    </div>
+
+    <div class="card">
+        <img src="imagen 2.png" alt="">
+        <br>
+        <a href="https://sites.google.com/dgb.edu.mx/resena/inicio">CIENCIAS NATURALES Y CIENCIAS SOCIALES 202</a>
+    </div>
+
+    <div class="video">
+        <video controls>
+            <source src="El arte de Coexistir.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <div class="card">
+        <img src="imagen 3.png" alt="">
+        <br>
+        <a href="https://sites.google.com/d/1QD5JmwE-K7duTJPUpISja83GiXEAdseM/p/1-KsY29i4-cbSHgd3cQaTjq003PmVj8Xy/edit?pli=1">TALLER DE CIENCIAS Y SEXUALIDAD DE GENERO 203</a>
+    </div>
+
+    <div class="card">
+        <img src="imagen 4.png" alt="">
+        <br>
+        <a href="https://sites.google.com/dgb.edu.mx/cortometraje-204beli-08/acerca-de">EDUCACION FISICA Y PENSAMIENTO FILOSOFICO Y HUMANIDADES 204</a>
+    </div>
+
+</div>
+
+</body>
+</html>
